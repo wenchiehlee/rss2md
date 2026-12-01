@@ -15,6 +15,7 @@
 
 ## 過額配售 
 <!-- _feedinvestment2_ start -->
+- 2026/11/30 - [討論牆| 騰勢初次上櫃<b>過額配售</b>100張，佔公開承銷數量比例5.39% | LINE TODAY](https://www.google.com/url?rct=j&sa=t&url=https://today.line.me/tw/v3/posts/list/article/rmYOaD8&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw1ZfjGnvBRSmu73ikkPfQPg)
 - 2026/11/30 - [騰勢初次上櫃<b>過額配售</b>100張，佔公開承銷數量比例5.39% - Yahoo股市](https://www.google.com/url?rct=j&sa=t&url=https://tw.stock.yahoo.com/news/%25E9%25A8%25B0%25E5%258B%25A2%25E5%2588%259D%25E6%25AC%25A1%25E4%25B8%258A%25E6%25AB%2583%25E9%2581%258E%25E9%25A1%258D%25E9%2585%258D%25E5%2594%25AE100%25E5%25BC%25B5-%25E4%25BD%2594%25E5%2585%25AC%25E9%2596%258B%25E6%2589%25BF%25E9%258A%25B7%25E6%2595%25B8%25E9%2587%258F%25E6%25AF%2594%25E4%25BE%258B5-39-010300098.html&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw2cpXEnjS1itB6YfwXLMysz)
 <!-- _feedinvestment2_ end -->
 
