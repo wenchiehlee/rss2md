@@ -9,8 +9,10 @@
 ## "掛牌" and ("抽籤" or "競拍" or "競價拍賣")
 
 <!-- _feedinvestment1_1_ start -->
-- 2026/11/24 - [騰勢<b>競拍</b>明天<b>抽籤</b>| 市場焦點| 證券 - 經濟日報](https://www.google.com/url?rct=j&sa=t&url=https://money.udn.com/money/story/5607/9897079&ct=ga&cd=CAIyIjQxYmVhYTFmNmEwMzBlM2I6Y29tLnR3OnpoLVRXOlRXOkw&usg=AOvVaw3NMrCaaTRY8QJtUXMDJGpV)
-- 2026/11/24 - [騰勢<b>競拍</b>明天<b>抽籤</b>| 市場焦點| 證券 - 經濟日報](https://www.google.com/url?rct=j&sa=t&url=https://money.udn.com/money/amp/story/5607/9897079&ct=ga&cd=CAIyIjQxYmVhYTFmNmEwMzBlM2I6Y29tLnR3OnpoLVRXOlRXOkw&usg=AOvVaw2KJuBC498x5J9q5U3ZmeVw)
+- 2026/12/02 - [登豐12/3起<b>競價拍賣</b>底價每股16元| 證券 - 中央社](https://www.google.com/url?rct=j&sa=t&url=https://www.cna.com.tw/news/afe/202612010275.aspx&ct=ga&cd=CAIyIjQxYmVhYTFmNmEwMzBlM2I6Y29tLnR3OnpoLVRXOlRXOkw&usg=AOvVaw2XDMMaL8tWaxIsD4oK7Z0J)
+- 2026/12/01 - [登豐12/3起<b>競價拍賣</b>底價每股16元 - 經濟日報](https://www.google.com/url?rct=j&sa=t&url=https://money.udn.com/money/story/5612/9913749&ct=ga&cd=CAIyIjQxYmVhYTFmNmEwMzBlM2I6Y29tLnR3OnpoLVRXOlRXOkw&usg=AOvVaw2IOtoEmc5xoYihhMEyRhTW)
+- 2026/12/01 - [《興櫃股》IC設計新兵登豐上櫃前<b>競拍</b>底價16元 - 富聯網](https://www.google.com/url?rct=j&sa=t&url=https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx%3FSN%3D6377182001%26PU%3D1002&ct=ga&cd=CAIyIjQxYmVhYTFmNmEwMzBlM2I6Y29tLnR3OnpoLVRXOlRXOkw&usg=AOvVaw1wI1uV2cXnTiywi_p9MnhG)
+- 2026/12/01 - [登豐12月18日<b>掛牌</b>上櫃，兩大產品線推升毛利率上揚 - 財訊快報](https://www.google.com/url?rct=j&sa=t&url=https://www.investor.com.tw/onlinenews/NewsContent.asp%3FarticleNo%3D14202612010141&ct=ga&cd=CAIyIjQxYmVhYTFmNmEwMzBlM2I6Y29tLnR3OnpoLVRXOlRXOkw&usg=AOvVaw3S6CXisQIqMZ6O7b-ITN19)
 <!-- _feedinvestment1_1_ end -->
 
 ## 過額配售 
