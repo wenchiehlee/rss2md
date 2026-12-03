@@ -20,6 +20,7 @@ jobs:
           timezone: 'Asia/taipei'
           max_entry: 500
           sort: true
+          allow_empty: true
           format: '- ${04year}/${02month}/${02day} - [${title}](${url})' 
           start_flag: "<!-- _feedinvestment1_ start -->"
           end_flag: "<!-- _feedinvestment1_ end -->"
@@ -36,6 +37,7 @@ jobs:
           timezone: 'Asia/taipei'
           max_entry: 500
           sort: true
+          allow_empty: true
           format: '- ${04year}/${02month}/${02day} - [${title}](${url})' 
           start_flag: "<!-- _feedinvestment1_1_ start -->"
           end_flag: "<!-- _feedinvestment1_1_ end -->"
@@ -52,6 +54,7 @@ jobs:
           timezone: 'Asia/taipei'
           max_entry: 500
           sort: true
+          allow_empty: true
           format: '- ${04year}/${02month}/${02day} - [${title}](${url})' 
           start_flag: "<!-- _feedinvestment2_ start -->"
           end_flag: "<!-- _feedinvestment2_ end -->"
@@ -90,21 +93,8 @@ jobs:
             https://wenchiehlee.github.io/mkdocs/feed_rss_updated.xml
         continue-on-error: true
 
-      # Feed: Work1
-      - name: Fetch Work1 Feed
-        uses: wenchiehlee/actions-readme-feed@v1
-        id: _feedwork1_
-        with:
-          file: 'README.md'
-          timezone: 'Asia/taipei'
-          max_entry: 500
-          sort: true
-          format: '- ${04year}/${02month}/${02day} - [${title}](${url})' 
-          start_flag: "<!-- _feedwork1_ start -->"
-          end_flag: "<!-- _feedwork1_ end -->"
-          url: |
-            https://wenchiehlee.synology.me/feed_rss_updated.xml
-        continue-on-error: true
+      # Feed: Work1 (disabled: wenchiehlee.synology.me:443 unreachable from GitHub Actions)
+      # - name: Fetch Work1 Feed -> https://wenchiehlee.synology.me/feed_rss_updated.xml
 
       # Feed: Life
       - name: Fetch Life Feed
@@ -174,7 +164,7 @@ jobs:
         
       # Commit changes if any feed updates occurred
       - name: Commit changes if any feeds
-        if: ${{ steps._feedinvestment1_.outputs.changed}} == 'true' || ${{steps._feedinvestment2_.outputs.changed}} == 'true' || ${{ steps._feedinvestment3_.outputs.changed}} == 'true' || ${{steps._feedwork_.outputs.changed}} == 'true' ||  ${{steps._feedwork1_.outputs.changed}} == 'true' || ${{steps._feedlife_.outputs.changed}} == 'true' ||  ${{steps._feedlife1_.outputs.changed}} == 'true' ||  ${{steps._feedlife2_.outputs.changed}} == 'true' ||  ${{steps._feedlife3_.outputs.changed}} == 'true' 
+        if: ${{ steps._feedinvestment1_.outputs.changed}} == 'true' || ${{steps._feedinvestment2_.outputs.changed}} == 'true' || ${{ steps._feedinvestment3_.outputs.changed}} == 'true' || ${{steps._feedwork_.outputs.changed}} == 'true' || ${{steps._feedlife_.outputs.changed}} == 'true' ||  ${{steps._feedlife1_.outputs.changed}} == 'true' ||  ${{steps._feedlife2_.outputs.changed}} == 'true' ||  ${{steps._feedlife3_.outputs.changed}} == 'true' 
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
