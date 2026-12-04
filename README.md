@@ -2,20 +2,11 @@
 ## 掛牌 競拍 抽籤 
 
 <!-- _feedinvestment1_ start -->
-- 2026/12/02 - [大大寬頻12月3日展開<b>競拍</b>每股底價48.6元12月18日上市 - TradingView](https://www.google.com/url?rct=j&sa=t&url=https://tw.tradingview.com/news/cnyes:3e574d044acdf:0/&ct=ga&cd=CAIyIDQxYmVhYTFmNmEwMzBlM2I6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw27ZtXrhM7N577XMkmyOu_2)
-- 2026/12/02 - [大大寬頻<b>競拍</b>底價48.6元12月18日<b>掛牌</b>上市搶AI寬頻商機 - BigGo 財經](https://www.google.com/url?rct=j&sa=t&url=https://finance.biggo.com.tw/news/4fed1c4b-215b-4b25-9951-74b89b83d33f&ct=ga&cd=CAIyIDQxYmVhYTFmNmEwMzBlM2I6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw2ue3V9wyL9F_mEI6I2mFFA)
-- 2026/12/02 - [登豐12/3起<b>競價拍賣</b>底價每股16元 - 經濟日報](https://www.google.com/url?rct=j&sa=t&url=https://money.udn.com/money/story/5612/9913749&ct=ga&cd=CAIyIDQxYmVhYTFmNmEwMzBlM2I6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw2IOtoEmc5xoYihhMEyRhTW)
-- 2026/12/01 - [登豐12/3起<b>競價拍賣</b>底價每股16元- SJTV - 信吉衛視+](https://www.google.com/url?rct=j&sa=t&url=https://www.sjtv.com.tw/articles/128691%3Flang%3Den&ct=ga&cd=CAIyIDQxYmVhYTFmNmEwMzBlM2I6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw2u-sVyb_MFkmxxXz4L4mkr)
-- 2026/12/01 - [登豐12/3起<b>競價拍賣</b>底價每股16元 - 經濟日報](https://www.google.com/url?rct=j&sa=t&url=https://money.udn.com/money/amp/story/5612/9913749&ct=ga&cd=CAIyIDQxYmVhYTFmNmEwMzBlM2I6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw1j8J3jrT58eEFdCpQ4I5Mm)
-- 2026/12/01 - [登豐12月18日<b>掛牌</b>上櫃，兩大產品線推升毛利率上揚 - 財訊快報](https://www.google.com/url?rct=j&sa=t&url=https://www.investor.com.tw/onlinenews/NewsContent.asp%3FarticleNo%3D14202612010141&ct=ga&cd=CAIyIDQxYmVhYTFmNmEwMzBlM2I6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw3S6CXisQIqMZ6O7b-ITN19)
 <!-- _feedinvestment1_ end -->
 
 ## "掛牌" and ("抽籤" or "競拍" or "競價拍賣")
 
 <!-- _feedinvestment1_1_ start -->
-- 2026/12/02 - [華芸科技12月18日轉上櫃<b>競拍</b>底價每股40元、12月3日開跑 - BigGo 財經](https://www.google.com/url?rct=j&sa=t&url=https://finance.biggo.com.tw/news/1c36aeb7-e826-4124-bffb-6ca088fce31a&ct=ga&cd=CAIyIjQxYmVhYTFmNmEwMzBlM2I6Y29tLnR3OnpoLVRXOlRXOkw&usg=AOvVaw18v32X5N77zpdFuiCGDPfh)
-- 2026/12/02 - [群益金鼎證券主辦華芸科技上櫃12月3日起<b>競拍</b>12月8日起申購| 櫃買動態 - 經濟日報](https://www.google.com/url?rct=j&sa=t&url=https://money.udn.com/money/story/11074/9916243%3Ffrom%3Dedn_next_story&ct=ga&cd=CAIyIjQxYmVhYTFmNmEwMzBlM2I6Y29tLnR3OnpoLVRXOlRXOkw&usg=AOvVaw06qNbi7WJtpgSVmWjFXP0S)
-- 2026/12/02 - [大大寬頻12月3日展開<b>競拍</b>每股底價48.6元12月18日上市 - TradingView](https://www.google.com/url?rct=j&sa=t&url=https://tw.tradingview.com/news/cnyes:3e574d044acdf:0/&ct=ga&cd=CAIyIjQxYmVhYTFmNmEwMzBlM2I6Y29tLnR3OnpoLVRXOlRXOkw&usg=AOvVaw27ZtXrhM7N577XMkmyOu_2)
 <!-- _feedinvestment1_1_ end -->
 
 ## 過額配售 
