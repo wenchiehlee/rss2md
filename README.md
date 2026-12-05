@@ -19,7 +19,6 @@
 
 ## 過額配售 
 <!-- _feedinvestment2_ start -->
-- 2026/12/04 - [宏于電機初上櫃掛牌首五個營業日穩定價格操作結果：累計買進225張 - MoneyDJ理財網](https://www.google.com/url?rct=j&sa=t&url=https://www.moneydj.com/kmdj/news/newsviewer.aspx%3Fa%3Dbfa16b51-5115-46fd-8900-6e64af0d99ce&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw0hph8crogz9mov_ZrPy00C)
 <!-- _feedinvestment2_ end -->
 
 ## mkdocs-investment
