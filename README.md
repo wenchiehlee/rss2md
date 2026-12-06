@@ -11,6 +11,7 @@
 
 ## 過額配售 
 <!-- _feedinvestment2_ start -->
+- 2026/12/06 - [討論牆| 和運租車初上市<b>過額配售</b>：0股 - LINE TODAY](https://www.google.com/url?rct=j&sa=t&url=https://today.line.me/tw/v3/posts/list/article/gzRJqrz&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw1QkZ5IFUngqRmJoOTsd0ZU)
 <!-- _feedinvestment2_ end -->
 
 ## mkdocs-investment
