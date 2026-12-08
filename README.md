@@ -2,16 +2,11 @@
 ## 掛牌 競拍 抽籤 
 
 <!-- _feedinvestment1_ start -->
-- 2026/12/07 - [毛利越做越高！ 這大廠前3季EPS達1.92元18日<b>掛牌</b>上櫃 - 三立iNEWS](https://www.google.com/url?rct=j&sa=t&url=https://inews.setn.com/news/1948731&ct=ga&cd=CAIyIDQxYmVhYTFmNmEwMzBlM2I6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw3QajFgRUjCGi_YlfeX-EON)
-- 2026/12/04 - [禾碩康<b>競拍</b>底價89.84元22日<b>掛牌</b>上市| 集中市場| 證券 - 經濟日報](https://www.google.com/url?rct=j&sa=t&url=https://money.udn.com/money/story/5710/9918746&ct=ga&cd=CAIyIDQxYmVhYTFmNmEwMzBlM2I6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw3leO4zKkwg25OQTJl8zlS8)
-- 2026/12/04 - [禾碩康-KY<b>競拍</b>將登場預計12/22<b>掛牌</b>上市 - MoneyDJ理財網](https://www.google.com/url?rct=j&sa=t&url=https://www.moneydj.com/kmdj/news/newsviewer.aspx%3Fa%3D4ea9ca08-ed9b-4030-97f0-caff7be06905&ct=ga&cd=CAIyIDQxYmVhYTFmNmEwMzBlM2I6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw1eiW9Iu8SxNnsuCjQg6kyL)
 <!-- _feedinvestment1_ end -->
 
 ## "掛牌" and ("抽籤" or "競拍" or "競價拍賣")
 
 <!-- _feedinvestment1_1_ start -->
-- 2026/12/07 - [抽中一張有望賺2.25萬！半導體貨梯王宏偉承銷價打8折重啟IPO 明起開放申購 - 鏡週刊](https://www.google.com/url?rct=j&sa=t&url=https://www.mirrormedia.mg/story/20261207-43bus-151326&ct=ga&cd=CAIyIjQxYmVhYTFmNmEwMzBlM2I6Y29tLnR3OnpoLVRXOlRXOkw&usg=AOvVaw2zK3KvdUq40CDGkpetQsci)
-- 2026/12/07 - [毛利越做越高！ 這大廠前3季EPS達1.92元18日<b>掛牌</b>上櫃 - 三立iNEWS](https://www.google.com/url?rct=j&sa=t&url=https://inews.setn.com/news/1948731&ct=ga&cd=CAIyIjQxYmVhYTFmNmEwMzBlM2I6Y29tLnR3OnpoLVRXOlRXOkw&usg=AOvVaw3QajFgRUjCGi_YlfeX-EON)
 <!-- _feedinvestment1_1_ end -->
 
 ## 過額配售 
