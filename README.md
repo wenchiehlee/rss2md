@@ -11,6 +11,7 @@
 
 ## 過額配售 
 <!-- _feedinvestment2_ start -->
+- 2026/12/10 - [騰勢公告本公司初次上櫃掛牌首五個營業日穩定價格操作結果 - MoneyDJ理財網](https://www.google.com/url?rct=j&sa=t&url=https://www.moneydj.com/kmdj/news/newsviewer.aspx%3Fa%3D6a6b33a6-d1dd-4fcf-ab81-2728bbb3c82b&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw1_jG7pipT4XS8LyJ1HV4aj)
 <!-- _feedinvestment2_ end -->
 
 ## mkdocs-investment
