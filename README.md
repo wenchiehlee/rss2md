@@ -11,7 +11,6 @@
 
 ## 過額配售 
 <!-- _feedinvestment2_ start -->
-- 2026/12/10 - [討論牆| 意騰-KY 公告本公司辦理股票初次上市<b>過額配售</b>內容| LINE TODAY](https://www.google.com/url?rct=j&sa=t&url=https://today.line.me/tw/v3/posts/list/article/1DE0NzB&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw1FwZB8qTSDP1qjrF7HPHyE)
 <!-- _feedinvestment2_ end -->
 
 ## mkdocs-investment
