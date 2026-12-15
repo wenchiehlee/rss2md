@@ -7,14 +7,16 @@
 ## "掛牌" and ("抽籤" or "競拍" or "競價拍賣")
 
 <!-- _feedinvestment1_1_ start -->
+- 2026/12/15 - [抽中現賺6萬？饗賓餐旅(7883)公開申購，股票<b>抽籤</b>該注意什麼？ - 鏈新聞ABMedia](https://www.google.com/url?rct=j&sa=t&url=https://abmedia.io/7883-public-subscription&ct=ga&cd=CAIyIjQxYmVhYTFmNmEwMzBlM2I6Y29tLnR3OnpoLVRXOlRXOkw&usg=AOvVaw2OdVLRnq6gLbOTekaU9qnA)
 <!-- _feedinvestment1_1_ end -->
 
 ## 過額配售 
 <!-- _feedinvestment2_ start -->
-- 2026/12/14 - [12/11興櫃公司持股轉讓明細| MoneyDJ理財網 - LINE TODAY](https://www.google.com/url?rct=j&sa=t&url=https://today.line.me/tw/v3/article/nXzaB7x&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw2kEW-xslHwhHjdWk4R-3xm)
-- 2026/12/14 - [12/11興櫃公司持股轉讓明細 - Yahoo股市](https://www.google.com/url?rct=j&sa=t&url=https://tw.stock.yahoo.com/news/12-11%25E8%2588%2588%25E6%25AB%2583%25E5%2585%25AC%25E5%258F%25B8%25E6%258C%2581%25E8%2582%25A1%25E8%25BD%2589%25E8%25AE%2593%25E6%2598%258E%25E7%25B4%25B0-002400419.html&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw2l2HEaDzobwxjuCcNAWQbS)
-- 2026/12/14 - [12/11興櫃公司持股轉讓明細](https://www.google.com/url?rct=j&sa=t&url=https://www.moneydj.com/kmdj/news/newsviewer.aspx%3Fa%3De0ca6754-df27-4c19-b91f-95eab5544b02&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw1om10iAUmlW1bcxL4cHcun)
-- 2026/12/14 - [興櫃申報轉讓：12月11日興櫃公司董監事持股轉讓申報一覽表 - 富聯網](https://www.google.com/url?rct=j&sa=t&url=https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx%3FSN%3D2457897002%26PU%3D1002&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw22Nzgo_XxEE4sckdRDScMA)
+- 2026/12/15 - [元太董事會通過向友達購置桃園市龜山區不動產，計約27.37億元| MoneyDJ理財網](https://www.google.com/url?rct=j&sa=t&url=https://today.line.me/tw/v3/article/yzOo6M1&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw2zQIgqNYlEQI45m2DT8zxz)
+- 2026/12/15 - [大大寬頻初上市前現增案，員工認購股款催繳期間為12/15~116/1/13 | MoneyDJ理財網](https://www.google.com/url?rct=j&sa=t&url=https://today.line.me/tw/v3/article/8njVkan&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw2WPunAuKa18tjR2iNZZ_nO)
+- 2026/12/14 - [登豐初上櫃<b>過額配售</b>100張，佔公開承銷數量比例3.94% - Yahoo股市](https://www.google.com/url?rct=j&sa=t&url=https://tw.stock.yahoo.com/news/%25E7%2599%25BB%25E8%25B1%2590%25E5%2588%259D%25E4%25B8%258A%25E6%25AB%2583%25E9%2581%258E%25E9%25A1%258D%25E9%2585%258D%25E5%2594%25AE100%25E5%25BC%25B5-%25E4%25BD%2594%25E5%2585%25AC%25E9%2596%258B%25E6%2589%25BF%25E9%258A%25B7%25E6%2595%25B8%25E9%2587%258F%25E6%25AF%2594%25E4%25BE%258B3-94-082100185.html&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw3VK5RY2dt45y9Mn3TG6kCL)
+- 2026/12/14 - [【公告】登豐辦理股票初次上櫃<b>過額配售</b>內容 - Yahoo股市](https://www.google.com/url?rct=j&sa=t&url=https://tw.stock.yahoo.com/news/%25E5%2585%25AC%25E5%2591%258A-%25E7%2599%25BB%25E8%25B1%2590%25E8%25BE%25A6%25E7%2590%2586%25E8%2582%25A1%25E7%25A5%25A8%25E5%2588%259D%25E6%25AC%25A1%25E4%25B8%258A%25E6%25AB%2583%25E9%2581%258E%25E9%25A1%258D%25E9%2585%258D%25E5%2594%25AE%25E5%2585%25A7%25E5%25AE%25B9-083326102.html&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw2ZH_dqk6klGwN3TTvpL3ON)
+- 2026/12/14 - [登豐初上櫃<b>過額配售</b>100張，佔公開承銷數量比例3.94% - 新聞- MoneyDJ理財網](https://www.google.com/url?rct=j&sa=t&url=https://www.moneydj.com/kmdj/news/newsviewer.aspx%3Fa%3D0a35ecb0-0530-48f1-a5b0-5936cbb8954a&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw1uJu1L4Qz4t74juccA40Vt)
 <!-- _feedinvestment2_ end -->
 
 ## mkdocs-investment
