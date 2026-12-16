@@ -7,6 +7,7 @@
 ## "掛牌" and ("抽籤" or "競拍" or "競價拍賣")
 
 <!-- _feedinvestment1_1_ start -->
+- 2026/12/16 - [餐飲股饗賓上市倒數！申購價暫定192元獲利雙位數成長](https://www.google.com/url?rct=j&sa=t&url=https://news.videoland.com.tw/article/2f6de98b-819d-472c-b411-4a8bc15c497a.html&ct=ga&cd=CAIyIjQxYmVhYTFmNmEwMzBlM2I6Y29tLnR3OnpoLVRXOlRXOkw&usg=AOvVaw1jLrBCsbmnCj9wIN5qLGSr)
 <!-- _feedinvestment1_1_ end -->
 
 ## 過額配售 
