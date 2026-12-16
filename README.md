@@ -2,6 +2,7 @@
 ## 掛牌 競拍 抽籤 
 
 <!-- _feedinvestment1_ start -->
+- 2026/12/16 - [餐飲股饗賓上市倒數！申購價暫定192元獲利雙位數成長](https://www.google.com/url?rct=j&sa=t&url=https://news.videoland.com.tw/article/2f6de98b-819d-472c-b411-4a8bc15c497a.html&ct=ga&cd=CAIyIDQxYmVhYTFmNmEwMzBlM2I6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw1jLrBCsbmnCj9wIN5qLGSr)
 <!-- _feedinvestment1_ end -->
 
 ## "掛牌" and ("抽籤" or "競拍" or "競價拍賣")
@@ -12,18 +13,6 @@
 
 ## 過額配售 
 <!-- _feedinvestment2_ start -->
-- 2026/12/15 - [耐特公告本公司辦理股票初次上市前現金增資收足股款暨現金增資基準日| MoneyDJ理財網](https://www.google.com/url?rct=j&sa=t&url=https://today.line.me/tw/v3/article/yzOoOGo&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw013iKB5V4ZWgbW-0lqGzdB)
-- 2026/12/15 - [山隆公告本公司因違反「加油站設置管理規則」遭裁處罰鍰累計達新台幣600萬元以上](https://www.google.com/url?rct=j&sa=t&url=https://today.line.me/tw/v3/article/peMaMpw&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw1l_Jco1BXsWb1DO8IWH4Ue)
-- 2026/12/15 - [采鈺公告本公司受邀參加機構投資人說明會| MoneyDJ理財網](https://www.google.com/url?rct=j&sa=t&url=https://today.line.me/tw/v3/article/DRqvqjX&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw0yKIKJFqlsUKjFLIarnmxp)
-- 2026/12/15 - [耐特:本公司辦理股票初次上市<b>過額配售</b>內容 - 鉅亨網](https://www.google.com/url?rct=j&sa=t&url=https://news.cnyes.com/news/id/6694310&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw3Cs_6-P3RAYJNognEpQWGt)
-- 2026/12/15 - [耐特初上市<b>過額配售</b>：0股- 新聞- MoneyDJ理財網](https://www.google.com/url?rct=j&sa=t&url=https://www.moneydj.com/kmdj/news/newsviewer.aspx%3Fa%3Df1a38cb4-4172-4043-921c-163fb59d0f99&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw0ht_58SRp9piSlZ6_O_Xme)
-- 2026/12/15 - [英柏得初上市<b>過額配售</b>：0股- 新聞- MoneyDJ理財網](https://www.google.com/url?rct=j&sa=t&url=https://www.moneydj.com/kmdj/news/newsviewer.aspx%3Fa%3D1b2e3c8f-b230-406a-8ec3-72b64c4a76af&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw3502zpvAxnvkbLtJ_yxT01)
-- 2026/12/15 - [將捷：將捷建設擬現增4000萬股、每股10元](https://www.google.com/url?rct=j&sa=t&url=https://m.moneydj.com/f1a.aspx%3Fa%3D904f451c-abb2-4a95-add4-f19dc3415ef3%26c%3DMB06&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw2kKltixgU7VuYA9O5_pJ_o)
-- 2026/12/15 - [【公告】耐特辦理股票初次上市前現金增資收足股款暨現金增資基準日 - Yahoo股市](https://www.google.com/url?rct=j&sa=t&url=https://tw.stock.yahoo.com/news/%25E5%2585%25AC%25E5%2591%258A-%25E8%2580%2590%25E7%2589%25B9%25E8%25BE%25A6%25E7%2590%2586%25E8%2582%25A1%25E7%25A5%25A8%25E5%2588%259D%25E6%25AC%25A1%25E4%25B8%258A%25E5%25B8%2582%25E5%2589%258D%25E7%258F%25BE%25E9%2587%2591%25E5%25A2%259E%25E8%25B3%2587%25E6%2594%25B6%25E8%25B6%25B3%25E8%2582%25A1%25E6%25AC%25BE%25E6%259A%25A8%25E7%258F%25BE%25E9%2587%2591%25E5%25A2%259E%25E8%25B3%2587%25E5%259F%25BA%25E6%25BA%2596%25E6%2597%25A5-071349253.html&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw24tL4i1mCY_tHNHAISIlG-)
-- 2026/12/15 - [【公告】耐特辦理股票初次上市<b>過額配售</b>內容 - Yahoo股市](https://www.google.com/url?rct=j&sa=t&url=https://tw.stock.yahoo.com/news/%25E5%2585%25AC%25E5%2591%258A-%25E8%2580%2590%25E7%2589%25B9%25E8%25BE%25A6%25E7%2590%2586%25E8%2582%25A1%25E7%25A5%25A8%25E5%2588%259D%25E6%25AC%25A1%25E4%25B8%258A%25E5%25B8%2582%25E9%2581%258E%25E9%25A1%258D%25E9%2585%258D%25E5%2594%25AE%25E5%2585%25A7%25E5%25AE%25B9-071347223.html&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw1FEjiuk48aSdidZGocub5E)
-- 2026/12/15 - [久威本公司受邀參加凱基證券舉辦之線上法人說明會 - MoneyDJ理財網](https://www.google.com/url?rct=j&sa=t&url=https://m.moneydj.com/f1a.aspx%3Fa%3D71c473fa-77fe-4eae-8954-5e01132ce5f3%26c%3DMB06&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw09RFffoV1kmts-LsFtrd89)
-- 2026/12/15 - [山太士本公司將於115年12月23日舉辦上櫃前業績發表會- 台股 - MoneyDJ理財網](https://www.google.com/url?rct=j&sa=t&url=https://m.moneydj.com/f1a.aspx%3Fa%3D626581f4-aa7d-4b68-af3f-525594768976%26c%3DMB06&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw1Q9-FZevkpHbho9N4ZwpYP)
-- 2026/12/15 - [討論牆| 登豐公告本公司辦理股票初次上櫃<b>過額配售</b>內容 - LINE TODAY](https://www.google.com/url?rct=j&sa=t&url=https://today.line.me/tw/v3/posts/list/article/GgPMnE7&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw22x-GZmdnVPJTGGbRXQ-Hh)
 <!-- _feedinvestment2_ end -->
 
 ## mkdocs-investment
