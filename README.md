@@ -18,6 +18,13 @@
 
 ## 過額配售 
 <!-- _feedinvestment2_ start -->
+- 2026/12/18 - [貝爾威勒(7861.TW) 相關新聞 - Yahoo股市](https://www.google.com/url?rct=j&sa=t&url=https://tw.stock.yahoo.com/quote/7861.TWO/news&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw3aUEFZDf-qkE8QzORQkt4r)
+- 2026/12/18 - [華芸科技普通股、現增股款繳納憑證12/18起轉上櫃買賣| MoneyDJ理財網 - LINE TODAY](https://www.google.com/url?rct=j&sa=t&url=https://today.line.me/tw/v3/article/mWvXV12&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw0AiRK-b9ElnQ--4kBfl09M)
+- 2026/12/18 - [宏偉公告本公司洽定上櫃買賣開始日並自同日起終止興櫃買賣| MoneyDJ理財網 - LINE TODAY](https://www.google.com/url?rct=j&sa=t&url=https://today.line.me/tw/v3/article/NvMJ6k8&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw2lzOiiwzIB5Ch-Paeurqzo)
+- 2026/12/18 - [華芸科技公告本公司洽定上櫃買賣開始日並自同日起終止興櫃買賣| MoneyDJ理財網](https://www.google.com/url?rct=j&sa=t&url=https://today.line.me/tw/v3/article/qo3yOx9&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw0bfB4Z7Yaq28fJ8VpQJjH_)
+- 2026/12/18 - [耐特(8058.TW) 個股公告 - Yahoo股市](https://www.google.com/url?rct=j&sa=t&url=https://tw.stock.yahoo.com/quote/8058.TWO/announcement&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw3XltO23asPUXiChe_AHq8g)
+- 2026/12/17 - [討論牆| 貝爾威勒初上市<b>過額配售</b>100張，佔公開承銷股數比例1.37% | LINE TODAY](https://www.google.com/url?rct=j&sa=t&url=https://today.line.me/tw/v3/posts/list/article/gzWJOj8&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw0RIJ8OlesqY_lA6tyYwtRI)
+- 2026/12/17 - [貝爾威勒初上市<b>過額配售</b>100張，佔公開承銷股數比例1.37% - Yahoo股市](https://www.google.com/url?rct=j&sa=t&url=https://tw.stock.yahoo.com/news/%25E8%25B2%259D%25E7%2588%25BE%25E5%25A8%2581%25E5%258B%2592%25E5%2588%259D%25E4%25B8%258A%25E5%25B8%2582%25E9%2581%258E%25E9%25A1%258D%25E9%2585%258D%25E5%2594%25AE100%25E5%25BC%25B5-%25E4%25BD%2594%25E5%2585%25AC%25E9%2596%258B%25E6%2589%25BF%25E9%258A%25B7%25E8%2582%25A1%25E6%2595%25B8%25E6%25AF%2594%25E4%25BE%258B1-37-015900103.html&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw3GdZHs-EJWttCZT0_Y5Qpm)
 <!-- _feedinvestment2_ end -->
 
 ## mkdocs-investment
