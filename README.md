@@ -7,13 +7,8 @@
 ## "掛牌" and ("抽籤" or "競拍" or "競價拍賣")
 
 <!-- _feedinvestment1_1_ start -->
-- 2026/12/18 - [生技新股29日<b>掛牌</b>！吉晟攻核醫藥物CDMO、科明白內障設備雙引擎成長 - Yahoo股市](https://www.google.com/url?rct=j&sa=t&url=https://tw.stock.yahoo.com/news/%25E7%2594%259F%25E6%258A%2580%25E6%2596%25B0%25E8%2582%25A129%25E6%2597%25A5%25E6%258E%259B%25E7%2589%258C-%25E5%2590%2589%25E6%2599%259F%25E6%2594%25BB%25E6%25A0%25B8%25E9%2586%25AB%25E8%2597%25A5%25E7%2589%25A9cdmo-%25E7%25A7%2591%25E6%2598%258E%25E7%2599%25BD%25E5%2585%25A7%25E9%259A%259C%25E8%25A8%25AD%25E5%2582%2599%25E9%259B%2599%25E5%25BC%2595%25E6%2593%258E%25E6%2588%2590%25E9%2595%25B7-090207528.html&ct=ga&cd=CAIyIjQxYmVhYTFmNmEwMzBlM2I6Y29tLnR3OnpoLVRXOlRXOkw&usg=AOvVaw0K1Wv1cpI5RKedziYGQA8z)
-- 2026/12/18 - [吉晟生技<b>競拍</b>均價36.38元參與台灣首項¹⁶¹Tb核醫臨床試驗| 鏡週刊 - LINE TODAY](https://www.google.com/url?rct=j&sa=t&url=https://today.line.me/tw/v3/article/GgPG0N7&ct=ga&cd=CAIyIjQxYmVhYTFmNmEwMzBlM2I6Y29tLnR3OnpoLVRXOlRXOkw&usg=AOvVaw2NYILkYqJ8lCNOX3iBEiCV)
-- 2026/12/18 - [吉晟生技<b>競拍</b>均價36.38元參與台灣首項¹⁶¹Tb核醫臨床試驗 - Yahoo新聞](https://www.google.com/url?rct=j&sa=t&url=https://tw.news.yahoo.com/%25E5%2590%2589%25E6%2599%259F%25E7%2594%259F%25E6%258A%2580%25E7%25AB%25B6%25E6%258B%258D%25E5%259D%2587%25E5%2583%25B936-38%25E5%2585%2583-%25E5%258F%2583%25E8%2588%2587%25E5%258F%25B0%25E7%2581%25A3%25E9%25A6%2596%25E9%25A0%2585-tb%25E6%25A0%25B8%25E9%2586%25AB%25E8%2587%25A8%25E5%25BA%258A%25E8%25A9%25A6%25E9%25A9%2597-083000809.html&ct=ga&cd=CAIyIjQxYmVhYTFmNmEwMzBlM2I6Y29tLnR3OnpoLVRXOlRXOkw&usg=AOvVaw1PrCuXU8_2v_PiVo1lR_HT)
-- 2026/12/18 - [股市短波－吉晟生超額認購達3.88倍- 證券．權證- 工商時報 - 中時新聞網](https://www.google.com/url?rct=j&sa=t&url=https://www.chinatimes.com/newspapers/20261218000428-260206&ct=ga&cd=CAIyIjQxYmVhYTFmNmEwMzBlM2I6Y29tLnR3OnpoLVRXOlRXOkw&usg=AOvVaw1ObOyL0_o0fGGh80-P1hUm)
-- 2026/12/18 - [吉晟生<b>競拍</b>超額認購3.88倍29日<b>掛牌</b>上櫃- 證券- 工商時報](https://www.google.com/url?rct=j&sa=t&url=https://www.ctee.com.tw/news/20261217701603-430201&ct=ga&cd=CAIyIjQxYmVhYTFmNmEwMzBlM2I6Y29tLnR3OnpoLVRXOlRXOkw&usg=AOvVaw2bkiTzb7-P5E_qwylg4rLn)
-- 2026/12/17 - [吉晟生技<b>競拍</b>均價36.38元參與台灣首項¹⁶¹Tb核醫臨床試驗 - 鏡週刊](https://www.google.com/url?rct=j&sa=t&url=https://www.mirrormedia.mg/story/20261217-10bus-162954&ct=ga&cd=CAIyIjQxYmVhYTFmNmEwMzBlM2I6Y29tLnR3OnpoLVRXOlRXOkw&usg=AOvVaw3tGc9MVOGnt1zj7EM2osK-)
-- 2026/12/17 - [吉晟生預計12月29日上櫃<b>競拍</b>均價36.38元 - 經濟日報](https://www.google.com/url?rct=j&sa=t&url=https://money.udn.com/money/story/5612/9946499%3Ffrom%3Dudnamp-referralnews_ch1001artbottom&ct=ga&cd=CAIyIjQxYmVhYTFmNmEwMzBlM2I6Y29tLnR3OnpoLVRXOlRXOkw&usg=AOvVaw0eqNcVBdV-G3upJdcPaZKP)
+- 2026/12/19 - [饗賓明年1月<b>掛牌</b>上市！22日起公開申購承銷價暫定192元- Mobile01](https://www.google.com/url?rct=j&sa=t&url=https://www.mobile01.com/topicdetail.php%3Ff%3D793%26t%3D7324838&ct=ga&cd=CAIyIjQxYmVhYTFmNmEwMzBlM2I6Y29tLnR3OnpoLVRXOlRXOkw&usg=AOvVaw0hkpmnh-N1ZLBplNgs_E5h)
+- 2026/12/18 - [麥味登兄弟公司要上市了！雞肉大廠年底開放<b>抽籤</b>、暫定一張2.7萬元Q3獲利飆增93%](https://www.google.com/url?rct=j&sa=t&url=https://www.ftnn.com.tw/news/606284&ct=ga&cd=CAIyIjQxYmVhYTFmNmEwMzBlM2I6Y29tLnR3OnpoLVRXOlRXOkw&usg=AOvVaw3o80gsYXvdvU96fNI7uwGu)
 <!-- _feedinvestment1_1_ end -->
 
 ## 過額配售 
