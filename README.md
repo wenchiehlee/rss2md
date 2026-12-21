@@ -7,6 +7,7 @@
 ## "掛牌" and ("抽籤" or "競拍" or "競價拍賣")
 
 <!-- _feedinvestment1_1_ start -->
+- 2026/12/22 - [饗賓明年1月<b>掛牌</b>上市！22日起公開申購承銷價暫定192元- Mobile01](https://www.google.com/url?rct=j&sa=t&url=https://www.mobile01.com/topicdetail.php%3Ff%3D793%26t%3D7325460&ct=ga&cd=CAIyIjQxYmVhYTFmNmEwMzBlM2I6Y29tLnR3OnpoLVRXOlRXOkw&usg=AOvVaw2VZJFVT4otub9A-rYlm3vy)
 <!-- _feedinvestment1_1_ end -->
 
 ## 過額配售 
