@@ -12,6 +12,10 @@
 
 ## 過額配售 
 <!-- _feedinvestment2_ start -->
+- 2026/12/22 - [興櫃申報轉讓：12月21日興櫃公司董監事持股轉讓申報一覽表 - 富聯網](https://www.google.com/url?rct=j&sa=t&url=https://ww2.money-link.com.tw/RealtimeNews/NewsContent.aspx%3FSN%3D2461063002%26PU%3D0010&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw2t4bhGUwzDAbwChT6V7Rkl)
+- 2026/12/22 - [禾碩康-KY(7874.TW) 走勢圖 - Yahoo股市](https://www.google.com/url?rct=j&sa=t&url=https://tw.stock.yahoo.com/quote/7874.TW&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw3n7DD8YPgMFbq5Qw6H6O4i)
+- 2026/12/22 - [禾碩康-KY普通股訂12/22起上市買賣| MoneyDJ理財網 - LINE TODAY](https://www.google.com/url?rct=j&sa=t&url=https://today.line.me/tw/v3/article/wJXzkQR&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw1RQHs7zU-NQ50L-y_IXo9F)
+- 2026/12/22 - [12/21興櫃公司持股轉讓明細](https://www.google.com/url?rct=j&sa=t&url=https://www.moneydj.com/kmdj/news/newsviewer.aspx%3Fa%3D35cb2451-83d7-4d40-a2fb-6764842edf85%26c%3DMB00&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw2jApprFF_WUV6B7GGsF3vh)
 <!-- _feedinvestment2_ end -->
 
 ## mkdocs-investment
