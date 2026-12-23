@@ -7,7 +7,11 @@
 ## "掛牌" and ("抽籤" or "競拍" or "競價拍賣")
 
 <!-- _feedinvestment1_1_ start -->
-- 2026/12/22 - [饗賓明年1月<b>掛牌</b>上市！22日起公開申購承銷價暫定192元- Mobile01](https://www.google.com/url?rct=j&sa=t&url=https://www.mobile01.com/topicdetail.php%3Ff%3D793%26t%3D7325460&ct=ga&cd=CAIyIjQxYmVhYTFmNmEwMzBlM2I6Y29tLnR3OnpoLVRXOlRXOkw&usg=AOvVaw2VZJFVT4otub9A-rYlm3vy)
+- 2026/12/23 - [產能利用率攀升碩正營益率站穩5成 - 自立晚報](https://www.google.com/url?rct=j&sa=t&url=https://www.idn.com.tw/news/news_content.aspx%3Fcatid%3D3%26catsid%3D1%26catdid%3D0%26artid%3D20261222kofang012&ct=ga&cd=CAIyIjQxYmVhYTFmNmEwMzBlM2I6Y29tLnR3OnpoLVRXOlRXOkw&usg=AOvVaw2uCAAKKunuQ3PGDLKjFhm3)
+- 2026/12/23 - [碩正擬明年1/12上櫃<b>競拍</b>底價每股306.67元- 財經 - 華視新聞網](https://www.google.com/url?rct=j&sa=t&url=https://news.cts.com.tw/cna/money/202612/202612223114797.html&ct=ga&cd=CAIyIjQxYmVhYTFmNmEwMzBlM2I6Y29tLnR3OnpoLVRXOlRXOkw&usg=AOvVaw3oB7RDqS5WKTP-w1vHnQPi)
+- 2026/12/22 - [碩正擬明年1/12上櫃<b>競拍</b>底價每股306.67元| 產業熱點 - 經濟日報](https://www.google.com/url?rct=j&sa=t&url=https://money.udn.com/money/story/5612/9956262&ct=ga&cd=CAIyIjQxYmVhYTFmNmEwMzBlM2I6Y29tLnR3OnpoLVRXOlRXOkw&usg=AOvVaw0nI2AQ59r-W3LkmJVUWuDI)
+- 2026/12/22 - [先進封裝材料廠碩正1/12上櫃，暫定承銷價368元- 台視財經](https://www.google.com/url?rct=j&sa=t&url=https://www.ttv.com.tw/finance/view/%3Fi%3D122026221520D06C9AC9D1E94960B4A23E320A945AD01BCA%26from%3D587&ct=ga&cd=CAIyIjQxYmVhYTFmNmEwMzBlM2I6Y29tLnR3OnpoLVRXOlRXOkw&usg=AOvVaw1n8Lm_0U3f62fSJ18XdyQx)
+- 2026/12/22 - [先進封裝材料廠碩正1/12上櫃，暫定承銷價368元- 頭條新聞 - MoneyDJ](https://www.google.com/url?rct=j&sa=t&url=https://www.moneydj.com/kmdj/news/newsviewer.aspx%3Fa%3D7c7898b4-0273-485e-bdcc-4ee292ce74df&ct=ga&cd=CAIyIjQxYmVhYTFmNmEwMzBlM2I6Y29tLnR3OnpoLVRXOlRXOkw&usg=AOvVaw0Rmu5JRWfu729fNE9HSI8x)
 <!-- _feedinvestment1_1_ end -->
 
 ## 過額配售 
