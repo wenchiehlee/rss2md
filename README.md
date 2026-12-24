@@ -15,6 +15,9 @@
 
 ## 過額配售 
 <!-- _feedinvestment2_ start -->
+- 2026/12/24 - [吉晟生(7762)初次上櫃<b>過額配售</b>：0股 - 環球生技月刊](https://www.google.com/url?rct=j&sa=t&url=https://news.gbimonthly.com/tw/invest/show.php%3Fnum%3D92352%26kind%3D21&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw1kbnngUMCWAZCMUGXlvy2K)
+- 2026/12/24 - [科明(7881)初上櫃<b>過額配售</b>100張，佔公開承銷數量比例4.40% - 環球生技月刊](https://www.google.com/url?rct=j&sa=t&url=https://news.gbimonthly.com/tw/invest/show.php%3Fnum%3D92347%26kind%3D21&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw2Poxvk1v4N8H-EyzVTpFfD)
+- 2026/12/24 - [[科明7881.TW] 公告本公司辦理股票初次上櫃<b>過額配售</b>內容 - BigGo 財經](https://www.google.com/url?rct=j&sa=t&url=https://finance.biggo.com.tw/news/twse_major_7881_1151223_152240&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw1sdvUT1zdx-QAQ-UlVx1Y4)
 - 2026/12/23 - [欣大健康本公司有價證券近期股量異常，故公告相關訊息以利投資人區別瞭解。 - LINE TODAY](https://www.google.com/url?rct=j&sa=t&url=https://today.line.me/tw/v3/article/zNm6VaK&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw2OEPI9pcHuYF4UCx84YqSe)
 - 2026/12/23 - [[吉晟生7762.TW] 公告本公司辦理股票初次上櫃<b>過額配售</b>內容 - BigGo 財經](https://www.google.com/url?rct=j&sa=t&url=https://finance.biggo.com.tw/news/twse_major_7762_1151223_163934&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw20y0EOSag1y135nvRPZmIA)
 - 2026/12/23 - [耐特:公告本公司上市掛牌首五個營業日穩定價格操作結果 - 鉅亨網](https://www.google.com/url?rct=j&sa=t&url=https://news.cnyes.com/news/id/6702663&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw2o-u8wo_TfuN0O_Cz0gGKs)
