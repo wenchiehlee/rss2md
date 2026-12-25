@@ -7,24 +7,11 @@
 ## "掛牌" and ("抽籤" or "競拍" or "競價拍賣")
 
 <!-- _feedinvestment1_1_ start -->
+- 2026/12/25 - [為什麼我寫了一套自動化系統，每天整理台股新的<b>競拍</b>資訊（沙龍使用指南） - 方格子](https://www.google.com/url?rct=j&sa=t&url=https://vocus.cc/article/6b2e6c88fd8978000163db9f&ct=ga&cd=CAIyIjQxYmVhYTFmNmEwMzBlM2I6Y29tLnR3OnpoLVRXOlRXOkw&usg=AOvVaw3YUETiVBt6TXagJcV9I71B)
 <!-- _feedinvestment1_1_ end -->
 
 ## 過額配售 
 <!-- _feedinvestment2_ start -->
-- 2026/12/25 - [耐特上市首五個交易日穩價期結束承銷商未執行<b>過額配售</b> - 鉅聞天下](https://www.google.com/url?rct=j&sa=t&url=https://www.bigmedia.com.tw/article/1798095839861&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw3MjX_iyEgj7XdRXwPVsZXc)
-- 2026/12/25 - [盟立通過2027年10.23億元資本支出購置設備並增建、裝修廠房 - 鉅聞天下](https://www.google.com/url?rct=j&sa=t&url=https://www.bigmedia.com.tw/article/1798095841368&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw1rKVX83wS6-E3uE8NWko2b)
-- 2026/12/25 - [普達系統:公告本公司辦理股票初次上櫃<b>過額配售</b>內容 - 鉅亨網](https://www.google.com/url?rct=j&sa=t&url=https://news.cnyes.com/news/id/6704088&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw3cEaK1Xo8Yfx3qaNkWjTvB)
-- 2026/12/24 - [宏偉初上櫃首5日穩定價格操作結果：0股| MoneyDJ理財網| LINE TODAY](https://www.google.com/url?rct=j&sa=t&url=https://today.line.me/tw/v3/article/QwkQo70&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw2sf2VAfkaSddMRTOCF0Po5)
-- 2026/12/24 - [[宏偉4565.TW] 公告本公司初次上櫃掛牌首五個營業日穩定價格操作結果 - BigGo 財經](https://www.google.com/url?rct=j&sa=t&url=https://finance.biggo.com.tw/news/twse_major_4565_1151224_155245&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw1TNGujrm-LpdPVoJ85DcQH)
-- 2026/12/24 - [普達系統公告本公司股票初次上櫃前現金增資收足股款暨現金增資基準日| MoneyDJ理財網](https://www.google.com/url?rct=j&sa=t&url=https://today.line.me/tw/v3/article/1Dzq2J8&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw1TuYoSFnt_e4hfqcWNpHsT)
-- 2026/12/24 - [[登豐7872.TW] 公告本公司初次上櫃掛牌首五個營業日穩定價格操作結果 - BigGo 財經](https://www.google.com/url?rct=j&sa=t&url=https://finance.biggo.com.tw/news/twse_major_7872_1151224_152205&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw1qLYhRAdPao9xEzyPGFbys)
-- 2026/12/24 - [吉晟生公告本公司辦理股票初次上櫃前現金增資收足股款暨現金增資基準日| MoneyDJ理財網](https://www.google.com/url?rct=j&sa=t&url=https://today.line.me/tw/v3/article/2DJPLQN&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw2MP1rejhu7UMtlUVLWDR1C)
-- 2026/12/24 - [[普達系統6599.TW] 公告本公司辦理股票初次上櫃<b>過額配售</b>內容 - BigGo 財經](https://www.google.com/url?rct=j&sa=t&url=https://finance.biggo.com.tw/news/twse_major_6599_1151224_154150&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw0T8qH424IJvHl5e8fvPufs)
-- 2026/12/24 - [普達系統初上櫃<b>過額配售</b>20張，佔公開承銷數量比例0.67% - Yahoo股市](https://www.google.com/url?rct=j&sa=t&url=https://tw.stock.yahoo.com/news/%25E6%2599%25AE%25E9%2581%2594%25E7%25B3%25BB%25E7%25B5%25B1%25E5%2588%259D%25E4%25B8%258A%25E6%25AB%2583%25E9%2581%258E%25E9%25A1%258D%25E9%2585%258D%25E5%2594%25AE20%25E5%25BC%25B5-%25E4%25BD%2594%25E5%2585%25AC%25E9%2596%258B%25E6%2589%25BF%25E9%258A%25B7%25E6%2595%25B8%25E9%2587%258F%25E6%25AF%2594%25E4%25BE%258B0-67-081000450.html&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw0PPpeeESqrHZelhsloa0s2)
-- 2026/12/24 - [普達系統初上櫃<b>過額配售</b>20張，佔公開承銷數量比例0.67% - 股市爆料同學會 - 理財寶](https://www.google.com/url?rct=j&sa=t&url=https://www.cmoney.tw/forum/article/192432671&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw2U0dWfReQLVZstwcDs_a6X)
-- 2026/12/24 - [普達系統公告本公司股票初次上櫃前現金增資收足股款暨現金增資基準日 - Yahoo股市](https://www.google.com/url?rct=j&sa=t&url=https://tw.stock.yahoo.com/news/%25E6%2599%25AE%25E9%2581%2594%25E7%25B3%25BB%25E7%25B5%25B1-%25E5%2585%25AC%25E5%2591%258A%25E6%259C%25AC%25E5%2585%25AC%25E5%258F%25B8%25E8%2582%25A1%25E7%25A5%25A8%25E5%2588%259D%25E6%25AC%25A1%25E4%25B8%258A%25E6%25AB%2583%25E5%2589%258D%25E7%258F%25BE%25E9%2587%2591%25E5%25A2%259E%25E8%25B3%2587%25E6%2594%25B6%25E8%25B6%25B3%25E8%2582%25A1%25E6%25AC%25BE%25E6%259A%25A8%25E7%258F%25BE%25E9%2587%2591%25E5%25A2%259E%25E8%25B3%2587%25E5%259F%25BA%25E6%25BA%2596%25E6%2597%25A5-074900984.html&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw0ot5uAL77ZmqamDWEkrdfG)
-- 2026/12/24 - [普達系統初上櫃<b>過額配售</b>20張，佔公開承銷數量比例0.67% - MoneyDJ](https://www.google.com/url?rct=j&sa=t&url=https://www.moneydj.com/kmdj/news/newsviewer.aspx%3Fa%3D00944229-6dc8-4055-922f-a576787c4ec0&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw3xveGB9AsB6-UeouV7rvLW)
-- 2026/12/24 - [討論牆| 吉晟生初次上櫃<b>過額配售</b>：0股 - LINE TODAY](https://www.google.com/url?rct=j&sa=t&url=https://today.line.me/tw/v3/posts/list/article/2DJPMwN&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw30oTcfPBNPtTbhfE-fYA1t)
 <!-- _feedinvestment2_ end -->
 
 ## mkdocs-investment
