@@ -7,9 +7,6 @@
 ## "掛牌" and ("抽籤" or "競拍" or "競價拍賣")
 
 <!-- _feedinvestment1_1_ start -->
-- 2026/12/24 - [饗賓明年1/5上市每股188.55元- 日報- 工商時報](https://www.google.com/url?rct=j&sa=t&url=https://www.ctee.com.tw/news/20261224700261-439901&ct=ga&cd=CAIyIjQxYmVhYTFmNmEwMzBlM2I6Y29tLnR3OnpoLVRXOlRXOkw&usg=AOvVaw12qR9S0MgFcXe2BxJsEgQj)
-- 2026/12/24 - [碩正科技1/12上櫃，<b>競拍</b>底價306.67元，暫定承銷價368元 - Yahoo股市](https://www.google.com/url?rct=j&sa=t&url=https://tw.stock.yahoo.com/news/%25E7%25A2%25A9%25E6%25AD%25A3%25E7%25A7%2591%25E6%258A%25801-12%25E4%25B8%258A%25E6%25AB%2583-%25E7%25AB%25B6%25E6%258B%258D%25E5%25BA%2595%25E5%2583%25B9306-67%25E5%2585%2583-%25E6%259A%25AB%25E5%25AE%259A%25E6%2589%25BF%25E9%258A%25B7%25E5%2583%25B9368%25E5%2585%2583-041525855.html&ct=ga&cd=CAIyIjQxYmVhYTFmNmEwMzBlM2I6Y29tLnR3OnpoLVRXOlRXOkw&usg=AOvVaw1L1q_GTKqWAx4C7HCyWQ_B)
-- 2026/12/23 - [先進封裝需求旺！碩正12/24啟動<b>競拍</b>暫定承銷價368元 - 壹蘋新聞網](https://www.google.com/url?rct=j&sa=t&url=https://news.nextapple.com/finance/20261223/C79610261A18587D7899388097EF1233&ct=ga&cd=CAIyIjQxYmVhYTFmNmEwMzBlM2I6Y29tLnR3OnpoLVRXOlRXOkw&usg=AOvVaw1Wln-8n2txM-TbiAYAVNnI)
 <!-- _feedinvestment1_1_ end -->
 
 ## 過額配售 
