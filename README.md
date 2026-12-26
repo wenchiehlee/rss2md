@@ -7,7 +7,6 @@
 ## "掛牌" and ("抽籤" or "競拍" or "競價拍賣")
 
 <!-- _feedinvestment1_1_ start -->
-- 2026/12/25 - [為什麼我寫了一套自動化系統，每天整理台股新的<b>競拍</b>資訊（沙龍使用指南） - 方格子](https://www.google.com/url?rct=j&sa=t&url=https://vocus.cc/article/6b2e6c88fd8978000163db9f&ct=ga&cd=CAIyIjQxYmVhYTFmNmEwMzBlM2I6Y29tLnR3OnpoLVRXOlRXOkw&usg=AOvVaw3YUETiVBt6TXagJcV9I71B)
 <!-- _feedinvestment1_1_ end -->
 
 ## 過額配售 
