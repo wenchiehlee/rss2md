@@ -11,6 +11,14 @@
 
 ## 過額配售 
 <!-- _feedinvestment2_ start -->
+- 2026/12/28 - [饗賓掛牌股票中籤率僅1.83％ 凍結市場資金137億元 - 自由財經](https://www.google.com/url?rct=j&sa=t&url=https://ec.ltn.com.tw/article/breakingnews/5685721&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw1GiE2LLD6CUc91G-xpcmxd)
+- 2026/12/28 - [[大大寬頻7901.TW] 公告本公司上市掛牌首五個營業日穩定價格操作結果 - BigGo 財經](https://www.google.com/url?rct=j&sa=t&url=https://finance.biggo.com.tw/news/twse_major_7901_1151228_151015&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw3Sfv9bu2mpVoW38aZzfiBI)
+- 2026/12/28 - [英柏得公告本公司上市掛牌首五個營業日穩定價格操作結果 - MoneyDJ](https://www.google.com/url?rct=j&sa=t&url=https://www.moneydj.com/kmdj/news/newsviewer.aspx%3Fa%3Dc6c0b912-edb4-4726-a352-8af7a2b5683a&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw3xXPwe9e6ZFXtM1J37bnfb)
+- 2026/12/28 - [估中籤率僅1.83％！饗賓IPO強勢吸金凍結市場百億資金 - 翻爆](https://www.google.com/url?rct=j&sa=t&url=https://turnnewsapp.com/livenews/finance/20261228002398-260410&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw3_5CjzvI-cMkFVaYkxpCvn)
+- 2026/12/28 - [抽中現賺逾4萬！饗賓IPO凍結市場137億中籤率僅1.83% - TVBS新聞](https://www.google.com/url?rct=j&sa=t&url=https://news.tvbs.com.tw/money/4071557&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw3RgmkKcpZOr5kH4KJbYttG)
+- 2026/12/28 - [饗賓IPO吸金137億逾7.2萬件申購中籤率僅1.83% - 壹蘋新聞網](https://www.google.com/url?rct=j&sa=t&url=https://news.nextapple.com/finance/20261228/90E34F1EC3C935D6F8504774E73031E8&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw0bce8Fr8EhB7wTPbVU1Cqr)
+- 2026/12/28 - [饗賓IPO吸金137億7.2萬人搶當股東、中籤率僅1.83 - 緯來新聞網](https://www.google.com/url?rct=j&sa=t&url=https://news.videoland.com.tw/article/eee3d558-7e90-4d09-b807-3b13be776f90.html&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw0G8qqBeklheEdcikmVd_WD)
+- 2026/12/28 - [《興櫃股》饗賓IPO申購凍資137億元中籤率僅1.83% - 富聯網](https://www.google.com/url?rct=j&sa=t&url=https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx%3FSN%3D6403785001%26PU%3D0010&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw1M02h8W6uvaGaeXDbPpLR4)
 <!-- _feedinvestment2_ end -->
 
 ## mkdocs-investment
