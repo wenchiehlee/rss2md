@@ -2,6 +2,11 @@
 ## 掛牌 競拍 抽籤 
 
 <!-- _feedinvestment1_ start -->
+- 2026/12/29 - [饗賓公開申購凍結市場資金137億元中籤率不到2% 1/5上市 - 鉅亨網](https://www.google.com/url?rct=j&sa=t&url=https://news.cnyes.com/news/id/6706664&ct=ga&cd=CAIyIDQxYmVhYTFmNmEwMzBlM2I6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw1HDWqXaJJfMKB9CTyWT0gM)
+- 2026/12/29 - [饗賓<b>掛牌</b>股票中籤率僅1.83％ 凍結市場資金137億元 - 自由財經](https://www.google.com/url?rct=j&sa=t&url=https://ec.ltn.com.tw/article/breakingnews/5685721&ct=ga&cd=CAIyIDQxYmVhYTFmNmEwMzBlM2I6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw1GiE2LLD6CUc91G-xpcmxd)
+- 2026/12/29 - [超秦新股今起開放公開申購預計1/8<b>掛牌</b>上市 - MoneyDJ](https://www.google.com/url?rct=j&sa=t&url=https://www.moneydj.com/kmdj/news/newsviewer.aspx%3Fa%3Da2f5983a-991e-47d5-9c6c-c7f6bbf59828&ct=ga&cd=CAIyIDQxYmVhYTFmNmEwMzBlM2I6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw1zaWeBPg_n8cBrD5qR6vTi)
+- 2026/12/29 - [饗賓<b>掛牌</b>股票中籤率僅1.83％ 凍結市場資金137億元 - 財富自由](https://www.google.com/url?rct=j&sa=t&url=https://stock.ltn.com.tw/article/ddw1gqan8gkx&ct=ga&cd=CAIyIDQxYmVhYTFmNmEwMzBlM2I6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw3S7K8hR_ocXOxs4xET0BmQ)
+- 2026/12/28 - [饗賓公開申購凍結市場資金137億元中籤率不到2% 1/5上市 - TradingView](https://www.google.com/url?rct=j&sa=t&url=https://tw.tradingview.com/news/cnyes:3fe1b4419acdf:0/&ct=ga&cd=CAIyIDQxYmVhYTFmNmEwMzBlM2I6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw2Ezhsb2fn5JTsLuaxwm909)
 <!-- _feedinvestment1_ end -->
 
 ## "掛牌" and ("抽籤" or "競拍" or "競價拍賣")
@@ -38,15 +43,7 @@
 - 2026/12/29 - [興櫃申報轉讓：12月28日興櫃公司董監事持股轉讓申報一覽表 - 富聯網](https://www.google.com/url?rct=j&sa=t&url=https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx%3FSN%3D2463055002%26PU%3D0009&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw2oVoIJlgBfhmbyIuWUc554)
 - 2026/12/29 - [饗賓IPO每股188.55元、逾7.2萬件申購、凍結137億元！中籤率僅1.83% | 魏鑫陽 - 風傳媒](https://www.google.com/url?rct=j&sa=t&url=https://www.storm.mg/article/11195324&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw3w9Gi9TxoSEvdooCzT31gN)
 - 2026/12/29 - [[英柏得7843.TW] 公告本公司上市掛牌首五個營業日穩定價格操作結果 - BigGo 財經](https://www.google.com/url?rct=j&sa=t&url=https://finance.biggo.com.tw/news/twse_major_7843_1151228_155317&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw06_ARkxeDopOrj_ohw7Mmb)
-- 2026/12/28 - [饗賓掛牌股票中籤率僅1.83％ 凍結市場資金137億元 - 自由財經](https://www.google.com/url?rct=j&sa=t&url=https://ec.ltn.com.tw/article/breakingnews/5685721&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw1GiE2LLD6CUc91G-xpcmxd)
-- 2026/12/28 - [[大大寬頻7901.TW] 公告本公司上市掛牌首五個營業日穩定價格操作結果 - BigGo 財經](https://www.google.com/url?rct=j&sa=t&url=https://finance.biggo.com.tw/news/twse_major_7901_1151228_151015&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw3Sfv9bu2mpVoW38aZzfiBI)
-- 2026/12/28 - [英柏得公告本公司上市掛牌首五個營業日穩定價格操作結果 - MoneyDJ](https://www.google.com/url?rct=j&sa=t&url=https://www.moneydj.com/kmdj/news/newsviewer.aspx%3Fa%3Dc6c0b912-edb4-4726-a352-8af7a2b5683a&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw3xXPwe9e6ZFXtM1J37bnfb)
-- 2026/12/28 - [估中籤率僅1.83％！饗賓IPO強勢吸金凍結市場百億資金 - 翻爆](https://www.google.com/url?rct=j&sa=t&url=https://turnnewsapp.com/livenews/finance/20261228002398-260410&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw3_5CjzvI-cMkFVaYkxpCvn)
 - 2026/12/28 - [大大寬頻公告本公司上市掛牌首五個營業日穩定價格操作結果 - MoneyDJ](https://www.google.com/url?rct=j&sa=t&url=https://www.moneydj.com/kmdj/news/newsviewer.aspx%3Fa%3Dcccce546-df46-41f0-b6cb-7402d73f89b1&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw2vZLRoe5V513Ll7XMKRMKP)
-- 2026/12/28 - [抽中現賺逾4萬！饗賓IPO凍結市場137億中籤率僅1.83% - TVBS新聞](https://www.google.com/url?rct=j&sa=t&url=https://news.tvbs.com.tw/money/4071557&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw3RgmkKcpZOr5kH4KJbYttG)
-- 2026/12/28 - [饗賓IPO吸金137億逾7.2萬件申購中籤率僅1.83% - 壹蘋新聞網](https://www.google.com/url?rct=j&sa=t&url=https://news.nextapple.com/finance/20261228/90E34F1EC3C935D6F8504774E73031E8&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw0bce8Fr8EhB7wTPbVU1Cqr)
-- 2026/12/28 - [饗賓IPO吸金137億7.2萬人搶當股東、中籤率僅1.83 - 緯來新聞網](https://www.google.com/url?rct=j&sa=t&url=https://news.videoland.com.tw/article/eee3d558-7e90-4d09-b807-3b13be776f90.html&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw0G8qqBeklheEdcikmVd_WD)
-- 2026/12/28 - [《興櫃股》饗賓IPO申購凍資137億元中籤率僅1.83% - 富聯網](https://www.google.com/url?rct=j&sa=t&url=https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx%3FSN%3D6403785001%26PU%3D0010&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw1M02h8W6uvaGaeXDbPpLR4)
 <!-- _feedinvestment2_ end -->
 
 ## mkdocs-investment
