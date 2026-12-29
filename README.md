@@ -31,6 +31,11 @@
 
 ## 過額配售 
 <!-- _feedinvestment2_ start -->
+- 2026/12/29 - [12/28興櫃公司持股轉讓明細| MoneyDJ理財網 - LINE TODAY](https://www.google.com/url?rct=j&sa=t&url=https://today.line.me/tw/v3/article/MLGg9m0&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw0_gZycnVtK9lGXzWHHNdCs)
+- 2026/12/29 - [貝爾威勒本公司上市掛牌首五個營業日穩定價格操作結果(更正) - MoneyDJ](https://www.google.com/url?rct=j&sa=t&url=https://www.moneydj.com/kmdj/news/newsviewer.aspx%3Fa%3D8365d91b-83f0-4e30-8b57-1ec1651017c4&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw2a-pCBsMzMLt7ZtA1T8avk)
+- 2026/12/29 - [華芸科技公告本公司初次上櫃掛牌首五個營業日穩定價格操作結果 - MoneyDJ](https://www.google.com/url?rct=j&sa=t&url=https://www.moneydj.com/kmdj/news/newsviewer.aspx%3Fa%3D43b473fc-593c-4e31-9b1e-e69008e25f70&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw0slO1d4UnIXk3kfu5sRGsr)
+- 2026/12/29 - [12/28興櫃公司持股轉讓明細](https://www.google.com/url?rct=j&sa=t&url=https://www.moneydj.com/kmdj/news/newsviewer.aspx%3Fa%3D22b4cb62-3bb8-4f45-8bbc-e42c0c88b571&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw3bFfLLE0-1PERj-rQF0v16)
+- 2026/12/29 - [興櫃申報轉讓：12月28日興櫃公司董監事持股轉讓申報一覽表 - 富聯網](https://www.google.com/url?rct=j&sa=t&url=https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx%3FSN%3D2463055002%26PU%3D0009&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw2oVoIJlgBfhmbyIuWUc554)
 - 2026/12/29 - [饗賓IPO每股188.55元、逾7.2萬件申購、凍結137億元！中籤率僅1.83% | 魏鑫陽 - 風傳媒](https://www.google.com/url?rct=j&sa=t&url=https://www.storm.mg/article/11195324&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw3w9Gi9TxoSEvdooCzT31gN)
 - 2026/12/29 - [[英柏得7843.TW] 公告本公司上市掛牌首五個營業日穩定價格操作結果 - BigGo 財經](https://www.google.com/url?rct=j&sa=t&url=https://finance.biggo.com.tw/news/twse_major_7843_1151228_155317&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw06_ARkxeDopOrj_ohw7Mmb)
 - 2026/12/28 - [饗賓掛牌股票中籤率僅1.83％ 凍結市場資金137億元 - 自由財經](https://www.google.com/url?rct=j&sa=t&url=https://ec.ltn.com.tw/article/breakingnews/5685721&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw1GiE2LLD6CUc91G-xpcmxd)
