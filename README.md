@@ -12,6 +12,12 @@
 ## "掛牌" and ("抽籤" or "競拍" or "競價拍賣")
 
 <!-- _feedinvestment1_1_ start -->
+- 2026/12/30 - [饗賓IPO申購吸引7.2萬人搶抽！137億元資金卡位百億餐飲集團1/5<b>掛牌</b>| 鴨鴨新聞Yaya News](https://www.google.com/url?rct=j&sa=t&url=https://yayanews.com.tw/42415/&ct=ga&cd=CAIyIjQxYmVhYTFmNmEwMzBlM2I6Y29tLnR3OnpoLVRXOlRXOkw&usg=AOvVaw2I3abTEE4rhk82nc3Eb9bm)
+- 2026/12/30 - [超秦企業開放申購預計1/8<b>掛牌</b>上市 - Yahoo新聞](https://www.google.com/url?rct=j&sa=t&url=https://tw.news.yahoo.com/%25E8%25B6%2585%25E7%25A7%25A6%25E4%25BC%2581%25E6%25A5%25AD%25E9%2596%258B%25E6%2594%25BE%25E7%2594%25B3%25E8%25B3%25BC-%25E9%25A0%2590%25E8%25A8%25881-8%25E6%258E%259B%25E7%2589%258C%25E4%25B8%258A%25E5%25B8%2582-075900312.html&ct=ga&cd=CAIyIjQxYmVhYTFmNmEwMzBlM2I6Y29tLnR3OnpoLVRXOlRXOkw&usg=AOvVaw2a2KzN4_siE3xwM2Lcw-In)
+- 2026/12/29 - [《個股重大訊息》個股動態：長榮海運、愛爾達-創、饗賓](https://www.google.com/url?rct=j&sa=t&url=https://wantrich.chinatimes.com/news/20261229900081-420101&ct=ga&cd=CAIyIjQxYmVhYTFmNmEwMzBlM2I6Y29tLnR3OnpoLVRXOlRXOkw&usg=AOvVaw1lZGq-SaC9YgD94z-Uk5xE)
+- 2026/12/29 - [普達系統（6599）今日正式上櫃！承銷價21.29元，首日一度跌破承銷價，抽中一張能賺多少？](https://www.google.com/url?rct=j&sa=t&url=https://www.top1markets.com/tw/news/poindus-6599-ipo-listing-price-stock-outlook-fm26&ct=ga&cd=CAIyIjQxYmVhYTFmNmEwMzBlM2I6Y29tLnR3OnpoLVRXOlRXOkw&usg=AOvVaw2HtY6TJlj9qWs6MiM0oW_e)
+- 2026/12/29 - [《興櫃股》饗賓IPO申購爆量凍資137億元 - 富聯網](https://www.google.com/url?rct=j&sa=t&url=https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx%3FSN%3D6404445001%26PU%3D1002&ct=ga&cd=CAIyIjQxYmVhYTFmNmEwMzBlM2I6Y29tLnR3OnpoLVRXOlRXOkw&usg=AOvVaw2K9wEyg1Ai68Os_Iyg7uTe)
+- 2026/12/29 - [中籤率1.83%！Buffet龍頭饗賓明年元月5日<b>掛牌</b>上市 - 鏡新聞](https://www.google.com/url?rct=j&sa=t&url=https://www.mnews.tw/story/mm-20261228-181fin-165510&ct=ga&cd=CAIyIjQxYmVhYTFmNmEwMzBlM2I6Y29tLnR3OnpoLVRXOlRXOkw&usg=AOvVaw0i1sOG3RMRlentraPC8YAa)
 <!-- _feedinvestment1_1_ end -->
 
 ## 過額配售 
