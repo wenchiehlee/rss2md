@@ -2,11 +2,6 @@
 ## 掛牌 競拍 抽籤 
 
 <!-- _feedinvestment1_ start -->
-- 2026/12/29 - [饗賓公開申購凍結市場資金137億元中籤率不到2% 1/5上市 - 鉅亨網](https://www.google.com/url?rct=j&sa=t&url=https://news.cnyes.com/news/id/6706664&ct=ga&cd=CAIyIDQxYmVhYTFmNmEwMzBlM2I6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw1HDWqXaJJfMKB9CTyWT0gM)
-- 2026/12/29 - [饗賓<b>掛牌</b>股票中籤率僅1.83％ 凍結市場資金137億元 - 自由財經](https://www.google.com/url?rct=j&sa=t&url=https://ec.ltn.com.tw/article/breakingnews/5685721&ct=ga&cd=CAIyIDQxYmVhYTFmNmEwMzBlM2I6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw1GiE2LLD6CUc91G-xpcmxd)
-- 2026/12/29 - [超秦新股今起開放公開申購預計1/8<b>掛牌</b>上市 - MoneyDJ](https://www.google.com/url?rct=j&sa=t&url=https://www.moneydj.com/kmdj/news/newsviewer.aspx%3Fa%3Da2f5983a-991e-47d5-9c6c-c7f6bbf59828&ct=ga&cd=CAIyIDQxYmVhYTFmNmEwMzBlM2I6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw1zaWeBPg_n8cBrD5qR6vTi)
-- 2026/12/29 - [饗賓<b>掛牌</b>股票中籤率僅1.83％ 凍結市場資金137億元 - 財富自由](https://www.google.com/url?rct=j&sa=t&url=https://stock.ltn.com.tw/article/ddw1gqan8gkx&ct=ga&cd=CAIyIDQxYmVhYTFmNmEwMzBlM2I6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw3S7K8hR_ocXOxs4xET0BmQ)
-- 2026/12/28 - [饗賓公開申購凍結市場資金137億元中籤率不到2% 1/5上市 - TradingView](https://www.google.com/url?rct=j&sa=t&url=https://tw.tradingview.com/news/cnyes:3fe1b4419acdf:0/&ct=ga&cd=CAIyIDQxYmVhYTFmNmEwMzBlM2I6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw2Ezhsb2fn5JTsLuaxwm909)
 <!-- _feedinvestment1_ end -->
 
 ## "掛牌" and ("抽籤" or "競拍" or "競價拍賣")
@@ -22,16 +17,12 @@
 
 ## 過額配售 
 <!-- _feedinvestment2_ start -->
+- 2026/12/30 - [[華芸科技7801.TW] 公告本公司初次上櫃掛牌首五個營業日穩定價格操作結果 - BigGo 財經](https://www.google.com/url?rct=j&sa=t&url=https://finance.biggo.com.tw/news/twse_major_7801_1151229_134224&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw1XWMpznTn-lkzbkdhsyFu3)
 - 2026/12/30 - [吉晟生(7762.TWO) 相關新聞 - Yahoo股市](https://www.google.com/url?rct=j&sa=t&url=https://tw.stock.yahoo.com/quote/7762.TWO/news&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw2_5Gc09-F6q6c_WQIqSqKF)
 - 2026/12/30 - [科明(7881.TWO) 個股公告 - Yahoo股市](https://www.google.com/url?rct=j&sa=t&url=https://tw.stock.yahoo.com/quote/7881/announcement&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw1cJYuYo7LER0rM6CxkBCv5)
 - 2026/12/29 - [[貝爾威勒7861.TW] 本公司上市掛牌首五個營業日穩定價格操作結果(更正) - BigGo 財經](https://www.google.com/url?rct=j&sa=t&url=https://finance.biggo.com.tw/news/twse_major_7861_1151229_152613&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw0jrQ8NVQaHt0AwulJTMY7z)
 - 2026/12/29 - [[貝爾威勒7861.TW] 本公司上市掛牌首五個營業日穩定價格操作結果 - BigGo 財經](https://www.google.com/url?rct=j&sa=t&url=https://finance.biggo.com.tw/news/twse_major_7861_1151229_150222&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw27hdkoKF3ikaIuZO1For6h)
-- 2026/12/29 - [12/28興櫃公司持股轉讓明細| MoneyDJ理財網 - LINE TODAY](https://www.google.com/url?rct=j&sa=t&url=https://today.line.me/tw/v3/article/MLGg9m0&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw0_gZycnVtK9lGXzWHHNdCs)
-- 2026/12/29 - [貝爾威勒本公司上市掛牌首五個營業日穩定價格操作結果(更正) - MoneyDJ](https://www.google.com/url?rct=j&sa=t&url=https://www.moneydj.com/kmdj/news/newsviewer.aspx%3Fa%3D8365d91b-83f0-4e30-8b57-1ec1651017c4&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw2a-pCBsMzMLt7ZtA1T8avk)
-- 2026/12/29 - [華芸科技公告本公司初次上櫃掛牌首五個營業日穩定價格操作結果 - MoneyDJ](https://www.google.com/url?rct=j&sa=t&url=https://www.moneydj.com/kmdj/news/newsviewer.aspx%3Fa%3D43b473fc-593c-4e31-9b1e-e69008e25f70&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw0slO1d4UnIXk3kfu5sRGsr)
 - 2026/12/29 - [饗賓公開申購凍結市場資金137億元中籤率不到2% 1/5上市| 鉅亨網- 台股新聞](https://www.google.com/url?rct=j&sa=t&url=https://m.cnyes.com/news/print/6706664&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw1Jrpjk0HxFAVQmi-3Ud91H)
-- 2026/12/29 - [12/28興櫃公司持股轉讓明細](https://www.google.com/url?rct=j&sa=t&url=https://www.moneydj.com/kmdj/news/newsviewer.aspx%3Fa%3D22b4cb62-3bb8-4f45-8bbc-e42c0c88b571&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw3bFfLLE0-1PERj-rQF0v16)
-- 2026/12/29 - [興櫃申報轉讓：12月28日興櫃公司董監事持股轉讓申報一覽表 - 富聯網](https://www.google.com/url?rct=j&sa=t&url=https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx%3FSN%3D2463055002%26PU%3D0009&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw2oVoIJlgBfhmbyIuWUc554)
 <!-- _feedinvestment2_ end -->
 
 ## mkdocs-investment
