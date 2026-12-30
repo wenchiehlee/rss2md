@@ -17,11 +17,11 @@
 
 ## 過額配售 
 <!-- _feedinvestment2_ start -->
+- 2026/12/30 - [[程曦資訊6898.TW] 本公司獲得勞動部勞動力發展署「116年度新聘家事類移工一站式服務暨入 ...](https://www.google.com/url?rct=j&sa=t&url=https://finance.biggo.jp/news/twse_major_6898_1151230_181138&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw35LcrMoyWPvU7OrhCzj_cV)
 - 2026/12/30 - [[華芸科技7801.TW] 公告本公司初次上櫃掛牌首五個營業日穩定價格操作結果 - BigGo 財經](https://www.google.com/url?rct=j&sa=t&url=https://finance.biggo.com.tw/news/twse_major_7801_1151229_134224&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw1XWMpznTn-lkzbkdhsyFu3)
 - 2026/12/30 - [吉晟生(7762.TWO) 相關新聞 - Yahoo股市](https://www.google.com/url?rct=j&sa=t&url=https://tw.stock.yahoo.com/quote/7762.TWO/news&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw2_5Gc09-F6q6c_WQIqSqKF)
 - 2026/12/30 - [科明(7881.TWO) 個股公告 - Yahoo股市](https://www.google.com/url?rct=j&sa=t&url=https://tw.stock.yahoo.com/quote/7881/announcement&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw1cJYuYo7LER0rM6CxkBCv5)
 - 2026/12/29 - [[貝爾威勒7861.TW] 本公司上市掛牌首五個營業日穩定價格操作結果(更正) - BigGo 財經](https://www.google.com/url?rct=j&sa=t&url=https://finance.biggo.com.tw/news/twse_major_7861_1151229_152613&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw0jrQ8NVQaHt0AwulJTMY7z)
-- 2026/12/29 - [[貝爾威勒7861.TW] 本公司上市掛牌首五個營業日穩定價格操作結果 - BigGo 財經](https://www.google.com/url?rct=j&sa=t&url=https://finance.biggo.com.tw/news/twse_major_7861_1151229_150222&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw27hdkoKF3ikaIuZO1For6h)
 - 2026/12/29 - [饗賓公開申購凍結市場資金137億元中籤率不到2% 1/5上市| 鉅亨網- 台股新聞](https://www.google.com/url?rct=j&sa=t&url=https://m.cnyes.com/news/print/6706664&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw1Jrpjk0HxFAVQmi-3Ud91H)
 <!-- _feedinvestment2_ end -->
 
