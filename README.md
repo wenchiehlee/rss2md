@@ -12,6 +12,7 @@
 - 2027/01/01 - [仲恩<b>競拍</b>價平均135.98元｜新聞快訊 - 永豐金證券](https://www.google.com/url?rct=j&sa=t&url=https://www.sinotrade.com.tw/richclub/news/6b367c04fa07162da5cdcbce&ct=ga&cd=CAIyIjQxYmVhYTFmNmEwMzBlM2I6Y29tLnR3OnpoLVRXOlRXOkw&usg=AOvVaw2UprrWnxWfS4qIKQT1Uj9c)
 - 2027/01/01 - [仲恩生醫<b>競拍</b>均價135.98元預計1月12日<b>掛牌</b>上市 - 工商時報](https://www.google.com/url?rct=j&sa=t&url=https://www.ctee.com.tw/news/20261231701604-430201&ct=ga&cd=CAIyIjQxYmVhYTFmNmEwMzBlM2I6Y29tLnR3OnpoLVRXOlRXOkw&usg=AOvVaw1nlwttRd8aYyx3xl8rGsK6)
 - 2027/01/01 - [「這生醫大廠」<b>競拍</b>吸金8.62億135.98元公開申購！<b>抽籤</b>、<b>掛牌</b>時間曝光 - Yahoo新聞](https://www.google.com/url?rct=j&sa=t&url=https://tw.news.yahoo.com/%25E9%2580%2599%25E7%2594%259F%25E9%2586%25AB%25E5%25A4%25A7%25E5%25BB%25A0-%25E7%25AB%25B6%25E6%258B%258D%25E5%2590%25B8%25E9%2587%25918-62%25E5%2584%2584-135-98%25E5%2585%2583%25E5%2585%25AC%25E9%2596%258B%25E7%2594%25B3%25E8%25B3%25BC-080000751.html&ct=ga&cd=CAIyIjQxYmVhYTFmNmEwMzBlM2I6Y29tLnR3OnpoLVRXOlRXOkw&usg=AOvVaw3V1bvfkiy93HEeaWUfmxon)
+- 2027/01/01 - [仲恩<b>競拍</b>價平均135.98元| 個股情報| 股市 - 聯合新聞網](https://www.google.com/url?rct=j&sa=t&url=https://udn.com/news/amp/story/7252/9973872&ct=ga&cd=CAIyIjQxYmVhYTFmNmEwMzBlM2I6Y29tLnR3OnpoLVRXOlRXOkw&usg=AOvVaw2cDadd9LFsA6QqviUprx_B)
 - 2027/01/01 - [「這生醫大廠」<b>競拍</b>吸金8.62億135.98元公開申購！<b>抽籤</b>、<b>掛牌</b>時間曝光 - 三立新聞](https://www.google.com/url?rct=j&sa=t&url=https://www.setn.com/news/1964644&ct=ga&cd=CAIyIjQxYmVhYTFmNmEwMzBlM2I6Y29tLnR3OnpoLVRXOlRXOkw&usg=AOvVaw2ijkVHxDX4cqQRPm79OmCA)
 - 2026/12/31 - [仲恩<b>競拍</b>價平均135.98元| 集中市場| 證券 - 經濟日報](https://www.google.com/url?rct=j&sa=t&url=https://money.udn.com/money/amp/story/5710/9973872&ct=ga&cd=CAIyIjQxYmVhYTFmNmEwMzBlM2I6Y29tLnR3OnpoLVRXOlRXOkw&usg=AOvVaw0bXIR_lmFGxzl68p83ppaV)
 - 2026/12/31 - [仲恩<b>競拍</b>價平均135.98元| 集中市場| 證券 - 經濟日報](https://www.google.com/url?rct=j&sa=t&url=https://money.udn.com/money/story/5710/9973872&ct=ga&cd=CAIyIjQxYmVhYTFmNmEwMzBlM2I6Y29tLnR3OnpoLVRXOlRXOkw&usg=AOvVaw1d2fXr_321rA_qt7uNlIQC)
@@ -23,12 +24,6 @@
 
 ## 過額配售 
 <!-- _feedinvestment2_ start -->
-- 2026/12/31 - [饗賓初上市<b>過額配售</b>268張，佔公開承銷股數比例5.04% | MoneyDJ理財網| LINE TODAY](https://www.google.com/url?rct=j&sa=t&url=https://today.line.me/tw/v3/article/qo3XPB9&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw3MlQe5Spa4rRtJ_FyFHUIT)
-- 2026/12/31 - [討論牆| 饗賓本公司辦理股票初次上市<b>過額配售</b>內容 - LINE TODAY](https://www.google.com/url?rct=j&sa=t&url=https://today.line.me/tw/v3/posts/list/article/kE13XO1&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw2J2ne1RBeaCPOTkzVfKkkQ)
-- 2026/12/31 - [[饗賓7883.TW] 本公司辦理股票初次上市<b>過額配售</b>內容 - BigGo ファイナンス](https://www.google.com/url?rct=j&sa=t&url=https://finance.biggo.jp/news/twse_major_7883_1151231_151303&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw1SzcO-QB2AZhhOVaHATdim)
-- 2026/12/31 - [[饗賓7883.TW] 本公司辦理股票初次上市前現金增資收足股款暨現金增資基準日](https://www.google.com/url?rct=j&sa=t&url=https://finance.biggo.jp/news/twse_major_7883_1151231_151248&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw032lrnYrjIAiKHOS3hvEPc)
-- 2026/12/31 - [討論牆| 饗賓初上市<b>過額配售</b>268張，佔公開承銷股數比例5.04% | LINE TODAY](https://www.google.com/url?rct=j&sa=t&url=https://today.line.me/tw/v3/posts/list/article/qo3XPB9&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw20ygnmHFkBFYfBE9a3fv8C)
-- 2026/12/31 - [禾碩康-KY 公告本公司上市掛牌首五個營業日穩定價格操作結果 - MoneyDJ](https://www.google.com/url?rct=j&sa=t&url=https://www.moneydj.com/kmdj/news/newsviewer.aspx%3Fa%3Dea79ad93-884b-46e4-9c87-2277416d046f&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw3OlVkMsTU97D3j_TyDtnK7)
 <!-- _feedinvestment2_ end -->
 
 ## mkdocs-investment
