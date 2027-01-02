@@ -7,19 +7,8 @@
 ## "掛牌" and ("抽籤" or "競拍" or "競價拍賣")
 
 <!-- _feedinvestment1_1_ start -->
-- 2027/01/01 - [仲恩生醫1／12 上市<b>掛牌</b>價每股135.98元- 證券．權證- 工商時報](https://www.google.com/url?rct=j&sa=t&url=https://www.chinatimes.com/newspapers/20270101000415-260206&ct=ga&cd=CAIyIjQxYmVhYTFmNmEwMzBlM2I6Y29tLnR3OnpoLVRXOlRXOkw&usg=AOvVaw3yJNJXJW5mNAXsrYEi1GRG)
-- 2027/01/01 - [饗食天堂母公司上市倒數！11.14億增資款全數到位、中籤率僅1.83% <b>掛牌</b>時間、承銷價格一次看](https://www.google.com/url?rct=j&sa=t&url=https://www.ftnn.com.tw/news/610011&ct=ga&cd=CAIyIjQxYmVhYTFmNmEwMzBlM2I6Y29tLnR3OnpoLVRXOlRXOkw&usg=AOvVaw0WNOrAw8NRq0DOVMOjTm94)
-- 2027/01/01 - [仲恩<b>競拍</b>價平均135.98元｜新聞快訊 - 永豐金證券](https://www.google.com/url?rct=j&sa=t&url=https://www.sinotrade.com.tw/richclub/news/6b367c04fa07162da5cdcbce&ct=ga&cd=CAIyIjQxYmVhYTFmNmEwMzBlM2I6Y29tLnR3OnpoLVRXOlRXOkw&usg=AOvVaw2UprrWnxWfS4qIKQT1Uj9c)
-- 2027/01/01 - [仲恩生醫<b>競拍</b>均價135.98元預計1月12日<b>掛牌</b>上市 - 工商時報](https://www.google.com/url?rct=j&sa=t&url=https://www.ctee.com.tw/news/20261231701604-430201&ct=ga&cd=CAIyIjQxYmVhYTFmNmEwMzBlM2I6Y29tLnR3OnpoLVRXOlRXOkw&usg=AOvVaw1nlwttRd8aYyx3xl8rGsK6)
-- 2027/01/01 - [「這生醫大廠」<b>競拍</b>吸金8.62億135.98元公開申購！<b>抽籤</b>、<b>掛牌</b>時間曝光 - Yahoo新聞](https://www.google.com/url?rct=j&sa=t&url=https://tw.news.yahoo.com/%25E9%2580%2599%25E7%2594%259F%25E9%2586%25AB%25E5%25A4%25A7%25E5%25BB%25A0-%25E7%25AB%25B6%25E6%258B%258D%25E5%2590%25B8%25E9%2587%25918-62%25E5%2584%2584-135-98%25E5%2585%2583%25E5%2585%25AC%25E9%2596%258B%25E7%2594%25B3%25E8%25B3%25BC-080000751.html&ct=ga&cd=CAIyIjQxYmVhYTFmNmEwMzBlM2I6Y29tLnR3OnpoLVRXOlRXOkw&usg=AOvVaw3V1bvfkiy93HEeaWUfmxon)
+- 2027/01/01 - [《興櫃股》仲恩生醫1／12 上市<b>掛牌</b>價每股135.98元 - 富聯網](https://www.google.com/url?rct=j&sa=t&url=https://ww2.money-link.com.tw/RealtimeNews/NewsContent.aspx%3FSN%3D6407919001%26PU%3D0010&ct=ga&cd=CAIyIjQxYmVhYTFmNmEwMzBlM2I6Y29tLnR3OnpoLVRXOlRXOkw&usg=AOvVaw0YhPfgQHq5O9LQCpBCGf5F)
 - 2027/01/01 - [仲恩<b>競拍</b>價平均135.98元| 個股情報| 股市 - 聯合新聞網](https://www.google.com/url?rct=j&sa=t&url=https://udn.com/news/amp/story/7252/9973872&ct=ga&cd=CAIyIjQxYmVhYTFmNmEwMzBlM2I6Y29tLnR3OnpoLVRXOlRXOkw&usg=AOvVaw2cDadd9LFsA6QqviUprx_B)
-- 2027/01/01 - [「這生醫大廠」<b>競拍</b>吸金8.62億135.98元公開申購！<b>抽籤</b>、<b>掛牌</b>時間曝光 - 三立新聞](https://www.google.com/url?rct=j&sa=t&url=https://www.setn.com/news/1964644&ct=ga&cd=CAIyIjQxYmVhYTFmNmEwMzBlM2I6Y29tLnR3OnpoLVRXOlRXOkw&usg=AOvVaw2ijkVHxDX4cqQRPm79OmCA)
-- 2026/12/31 - [仲恩<b>競拍</b>價平均135.98元| 集中市場| 證券 - 經濟日報](https://www.google.com/url?rct=j&sa=t&url=https://money.udn.com/money/amp/story/5710/9973872&ct=ga&cd=CAIyIjQxYmVhYTFmNmEwMzBlM2I6Y29tLnR3OnpoLVRXOlRXOkw&usg=AOvVaw0bXIR_lmFGxzl68p83ppaV)
-- 2026/12/31 - [仲恩<b>競拍</b>價平均135.98元| 集中市場| 證券 - 經濟日報](https://www.google.com/url?rct=j&sa=t&url=https://money.udn.com/money/story/5710/9973872&ct=ga&cd=CAIyIjQxYmVhYTFmNmEwMzBlM2I6Y29tLnR3OnpoLVRXOlRXOkw&usg=AOvVaw1d2fXr_321rA_qt7uNlIQC)
-- 2026/12/31 - [仲恩生醫<b>競拍</b>均價135.98元預計1/12<b>掛牌</b>上市- 頭條新聞 - MoneyDJ](https://www.google.com/url?rct=j&sa=t&url=https://www.moneydj.com/kmdj/news/newsviewer.aspx%3Fa%3D30b12523-524d-43cf-a996-579f122884f7&ct=ga&cd=CAIyIjQxYmVhYTFmNmEwMzBlM2I6Y29tLnR3OnpoLVRXOlRXOkw&usg=AOvVaw0X-1LfKXguIksfTOZxQ_05)
-- 2026/12/31 - [仲恩生醫<b>競拍</b>均價135.98元預計1月12日<b>掛牌</b>上市](https://www.google.com/url?rct=j&sa=t&url=https://money.udn.com/money/story/11074/9973561&ct=ga&cd=CAIyIjQxYmVhYTFmNmEwMzBlM2I6Y29tLnR3OnpoLVRXOlRXOkw&usg=AOvVaw14lfMjzZgXSGuLaMIf2jwF)
-- 2026/12/31 - [仲恩生醫<b>競拍</b>均價135.98元，明年1/12<b>掛牌</b>上市 - 財訊快報](https://www.google.com/url?rct=j&sa=t&url=https://www.investor.com.tw/onlinenews/NewsContent.asp%3FarticleNo%3D14202612310149&ct=ga&cd=CAIyIjQxYmVhYTFmNmEwMzBlM2I6Y29tLnR3OnpoLVRXOlRXOkw&usg=AOvVaw3mgMXwCOvBvpF-avCmkYA0)
-- 2026/12/31 - [仲恩生醫<b>競拍</b>均價135.98元預計2027年1/12上市 - 環球生技月刊](https://www.google.com/url?rct=j&sa=t&url=https://news.gbimonthly.com/tw/invest/show.php%3Fnum%3D92511%26kind%3D51&ct=ga&cd=CAIyIjQxYmVhYTFmNmEwMzBlM2I6Y29tLnR3OnpoLVRXOlRXOkw&usg=AOvVaw1oqEVEJli-ZcT0qEbDhMlb)
 <!-- _feedinvestment1_1_ end -->
 
 ## 過額配售 
