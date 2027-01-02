@@ -13,6 +13,7 @@
 
 ## 過額配售 
 <!-- _feedinvestment2_ start -->
+- 2027/01/02 - [申購凍結137億！餐飲龍頭中籤率不到2％ 元月5日掛牌上市 - 三立iNEWS](https://www.google.com/url?rct=j&sa=t&url=https://inews.setn.com/news/1965385&ct=ga&cd=CAIyIDdhMWZmN2RkNDBhZjFjMzk6Y29tLnR3OnpoLVRXOlRX&usg=AOvVaw3SECWpl9Viz5lBgdHJbWAv)
 <!-- _feedinvestment2_ end -->
 
 ## mkdocs-investment
